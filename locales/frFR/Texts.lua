@@ -33,7 +33,7 @@ addon.localeData.frFR.texts = {
     STEALTH = { name = "Camouflage", gruppe = {"Désormais, je ne suis qu'une rumeur.","*se glisse dans l'ombre et se tait.*"} },
     VANISH = { name = "Disparition", gruppe = {"Ma présence était provisoire de toute façon.","*disparaît aux regards, ne laissant qu'une place vide.*"} },
     VENOM = { name = "Venin", gruppe = {"Le dernier ingrédient est la patience.","*examine la lame miroitante.*"} },
-    SHANK = { name = "Shank", gruppe = {"Pas de théâtre. Juste une brève apparition.","*porte un coup bref et reprend couvert.*"}, ziel = {"Pas de théâtre. Juste une brève apparition.","*porte un coup bref et reprend couvert.*"} },
+    SHANK = { name = "Shank", gruppe = {"Pas de théâtre. Juste une brève apparition.","*porte un coup bref et se remet à couvert.*"}, ziel = {"Pas de théâtre. Juste une brève apparition.","*porte un coup bref et se remet à couvert.*"} },
     DISTRACT = { name = "Distraction", gruppe = {"Il y a sûrement quelque chose de plus intéressant là-bas.","*désigne discrètement le lointain.*"} },
     DISARM_TRAP = { name = "Désamorcer piège", gruppe = {"Une surprise de moins. Quelle générosité.","*examine le piège et recule prudemment.*"} },
     CRIPPLING_POISON = { name = "Poison affaiblissant", gruppe = {"La lenteur a aussi ses avantages.","*range une fiole de poison étiquetée.*"} },
