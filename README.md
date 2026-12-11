@@ -1,3 +1,32 @@
 # SchurkenRP
 
-Initial repository for the SchurkenRP class addon. Development is performed via pull requests.
+Version 0.1.0 – initialer Entwicklungsstand für WoW Forever (Interface 16001).
+
+43 manuell aufrufbare RP-Schlüssel in deDE, enUS und frFR. Originale Sprachzeilen und /me-Emotes, neun volkstypische Startpools für Verstohlenheit und Ambient, MusicRP (drei Originaltext-Pools), persönliche Texte pro Charakter und gemeinsame Konsolendiagnose. Die Rassenpools sind ein erster Ausbau, keine vollständige Matrix.
+
+## Installation
+
+Den Ordner SchurkenRP nach Interface/AddOns/ kopieren, neu laden. RPChatMod ist optional für die gemeinsame Chatsprache.
+
+```
+/srp help
+/srp list
+/srp chance 100
+/srp cooldown 0
+/srp ambient off
+/srp SINISTER_STRIKE
+```
+
+Makrobeispiel (deDE; den Zaubernamen aus dem eigenen Zauberbuch übernehmen):
+```
+#showtooltip Finsterer Stoß
+/cast Finsterer Stoß
+/srp SINISTER_STRIKE
+```
+Der Makrotext bestätigt keinen erfolgreichen Zauber. Es gibt keine automatische Ausgabe aus Zauberereignissen. Ambient-Timer merken nur Text vor; der nächste manuelle RP-Aufruf kann ihn ausgeben. Wer unbemerkt bleiben möchte, sollte bei Verstohlenheit, Verschwinden und Taschendiebstahl keine öffentlichen RP-Zeilen verwenden. Bei deaktivierter Textchance wird nichts gesendet.
+
+Gifte und Blendungspulver sind manuelle Herstellungstexte, passive Talente (DETECT_TRAPS, SAFE_FALL, POISED) reine RP-Keys ohne Zauberzuordnung. SHANK und POISED sind neuere Forever-Einträge; ihre IDs werden hier nicht geraten. PICK_LOCK ist ebenfalls manuell. Referenzen: https://questing.wiki/wow-forever/spells/rogue/ (Beta 1.60.1.70170) und https://topbuilds.gg/wow-forever/rogue/spellbook/ (neuere Zauberbuchübersicht). Nur eigene RP-Texte, keine kopierten Beschreibungen.
+
+RPChatMod-Registry, RPControlCenter, RPTextStudio und RPAddOns-Manifest sind separate Folgearbeiten. Ingame-Abnahme ausstehend.
+
+Code MPL-2.0; Texte CC BY-SA 4.0. Abgeleitete Programmdateien aus KriegerRP, Copyright (c) 2026 Hannes Weichselbaum; siehe NOTICE.
