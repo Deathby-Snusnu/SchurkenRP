@@ -2,13 +2,13 @@
 -- Original role-playing dialogue and emotes.
 local _, addon = ...
 addon.localeData.enUS.racial = {
-    DWARF = { STEALTH = {"A quiet dwarf is no rumor. It is craftsmanship.","*checks the buckles and avoids every rattle.*"} },
-    GNOME = { STEALTH = {"Noise level: excellent. Visibility: negligible.","*scribbles a tiny measurement graph in a notebook.*"} },
-    HUMAN = { STEALTH = {"In Stormwind you learn early that an alley should have two exits.","*glances casually over both shoulders.*"} },
-    NIGHTELF = { STEALTH = {"The forest knows my footsteps. It keeps them to itself.","*listens to the soft rustle of leaves.*"} },
-    HIGH_ELF = { STEALTH = {"An elegant movement needs no applause.","*smooths the cloak with an effortless gesture.*"} },
-    SKYBORNE = { STEALTH = {"The wind carries secrets better than words.","*tilts the head and listens to the wind.*"} },
-    ORC = { STEALTH = {"Not every victory needs a war cry.","*tightens the leather straps and waits silently.*"} },
-    TROLL = { STEALTH = {"Shadows dance even without drums.","*sways quietly to an inaudible melody.*"} },
-    UNDEAD = { STEALTH = {"One advantage of my condition: no racing heartbeat.","*adjusts a creaking joint with a dry look.*"} },
+    DWARF = { STEALTH = {"A quiet dwarf is no rumor. It is craftsmanship.","*checks the buckles and avoids every rattle.*"}, SINISTER_STRIKE = {"By the anvil, even short strikes need fine workmanship.", "*examines the weapon grip with a craftsperson's eye.*"}, PREPARATION = {"Buckles first, trouble second.", "*lays the equipment out in a neat row.*"} },
+    GNOME = { STEALTH = {"Noise level: excellent. Visibility: negligible.","*scribbles a tiny measurement graph in a notebook.*"}, SINISTER_STRIKE = {"Impulse transfer: satisfactory. Courtesy: secondary.", "*records the reading of an imaginary gauge.*"}, PREPARATION = {"The backup for the backup device is calibrated.", "*arranges tiny labelled boxes by size.*"} },
+    HUMAN = { STEALTH = {"In Stormwind you learn early that an alley should have two exits.","*glances casually over both shoulders.*"}, SINISTER_STRIKE = {"In Stormwind that would pass for a brief negotiation.", "*adjusts the collar with businesslike composure.*"}, PREPARATION = {"A city teaches patience, especially at its gates.", "*checks a crumpled map of the alleys.*"} },
+    NIGHTELF = { STEALTH = {"The forest knows my footsteps. It keeps them to itself.","*listens to the soft rustle of leaves.*"}, SINISTER_STRIKE = {"One brief strike, then the path belongs to the forest again.", "*draws the weapon back into the shadow of the body.*"}, PREPARATION = {"The moon rewards those ready before dusk.", "*ties a loose leather strap without a sound.*"} },
+    HIGH_ELF = { STEALTH = {"An elegant movement needs no applause.","*smooths the cloak with an effortless gesture.*"}, SINISTER_STRIKE = {"Precision is a matter of bearing, not noise.", "*realigns the weapon with a brief measured motion.*"}, PREPARATION = {"The art lies in carrying nothing superfluous.", "*arranges the equipment with almost ceremonial care.*"} },
+    SKYBORNE = { STEALTH = {"The wind carries secrets better than words.","*tilts the head and listens to the wind.*"}, SINISTER_STRIKE = {"The wind knows no straight path and still arrives.", "*lets the momentum fade like a departing gust.*"}, PREPARATION = {"Those who would travel freely pack light.", "*checks the equipment straps in the breeze.*"} },
+    ORC = { STEALTH = {"Not every victory needs a war cry.","*tightens the leather straps and waits silently.*"}, SINISTER_STRIKE = {"A resolute strike is more honest than a false promise.", "*straightens after the strike with firm footing.*"}, PREPARATION = {"The clan relies on deeds, not luck.", "*checks the straps with a brief resolute pull.*"} },
+    TROLL = { STEALTH = {"Shadows dance even without drums.","*sways quietly to an inaudible melody.*"}, SINISTER_STRIKE = {"The blade finds the rhythm even when the drum is silent.", "*ends the strike with a springing turn.*"}, PREPARATION = {"A good dance begins with firmly tied straps.", "*arranges small charms until they no longer touch.*"} },
+    UNDEAD = { STEALTH = {"One advantage of my condition: no racing heartbeat.","*adjusts a creaking joint with a dry look.*"}, SINISTER_STRIKE = {"That was almost as pleasant as an undisturbed grave.", "*examines the weapon with the composure of an old gravestone.*"}, PREPARATION = {"Spare parts are a sensitive subject in my trade.", "*checks the fit of the gloves with a dry expression.*"} },
 }

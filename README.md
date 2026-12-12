@@ -2,7 +2,10 @@
 
 Version 0.2.0 – erste redaktionelle Inhaltswelle für WoW Forever (Interface 16001).
 
-43 manuell aufrufbare RP-Schlüssel in deDE, enUS und frFR. Originale Sprachzeilen und /me-Emotes, neun volkstypische Startpools für Verstohlenheit und Ambient, MusicRP (drei Originaltext-Pools), persönliche Texte pro Charakter und gemeinsame Konsolendiagnose. Alle 43 Fähigkeiten haben mindestens vier allgemeine Varianten je Sprache. Zielpools wurden ebenfalls erweitert. Die Rassenpools sind ein erster Ausbau, keine vollständige Matrix.
+43 manuell aufrufbare RP-Schlüssel in deDE, enUS und frFR. Originale Sprachzeilen und /me-Emotes, neun Völker mit je drei Fähigkeitspools (Verstohlenheit, Finsterer Stoß, Vorbereitung) sowie Ambient, MusicRP (drei Originaltext-Pools), persönliche Texte pro Charakter und gemeinsame Konsolendiagnose. Alle 43 Fähigkeiten haben mindestens vier allgemeine Varianten je Sprache. Zielpools wurden ebenfalls erweitert. Die Rassenpools und Ambient-Texte sind ein erster Ausbau, keine vollständige Matrix.
+
+
+Jeder vorhandene MusicRP-Pool enthält drei eigene Texte pro Sprache; Ambient wurde um zwei eigenständige Einträge pro Pool ergänzt. Die Zielgrößen der gesamten Inhaltswelle sind noch nicht erreicht.
 
 ## Installation
 
