@@ -183,7 +183,7 @@ SlashCmdList["SCHURKENRP"] = function(message)
     if addon.HandleCommandQuery(command, arg, "/srp") then return end
     if command == "help" or command == "?" then help()
     elseif command == "status" then addon.CommandStatus()
-    elseif command == "debug" then addon.CommandDebug("ROGUE", "0.1.0")
+    elseif command == "debug" then addon.CommandDebug("ROGUE", "0.2.0")
     elseif command == "list" then listKeys(arg:lower())
     elseif command == "music" then MusicCommand(arg)
     elseif command == "ambient" then ambient(arg)
