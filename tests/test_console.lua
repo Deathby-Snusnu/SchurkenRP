@@ -101,4 +101,48 @@ if profile[3] then
         end
     end
 end
+if name=="SchurkenRP" then
+    local _, messages, addon, env=load("enUS", "ROGUE", modern, legacy)
+    env.SlashCmdList={}
+    addon.ready=true
+    addon.db={chatChannel="SAY",outputLanguage="deDE",racialTextChance=40}
+    addon.localeData={deDE={texts={}}}
+    addon.HasPersonalTextKey=function() return false end
+    addon.TryAmbient=function() return false end
+    for _, path in ipairs({"core/CommandDiagnostics.lua","core/Commands.lua"}) do
+        local f
+        if setfenv then f=assert(loadfile(path)); setfenv(f,env)
+        else f=assert(loadfile(path,"t",env)) end
+        f(name,addon)
+    end
+    local cases={
+        {"channel INVALID","FF6060","Ungueltiger Kanal."},
+        {"language invalid","FF6060","Benutzung: /srp language deDE|enUS|frFR"},
+        {"chance 101","FF6060","Benutzung: /srp chance 0-100"},
+        {"cooldown -1","FF6060","Benutzung: /srp cooldown 0-3600"},
+        {"racial 101","FF6060","Usage: /srp racial 0-100"},
+        {"list invalid","FF6060","Benutzung: /srp list [racial|all]"},
+        {"music chance 101","FF6060","Benutzung: /srp music chance 0-100"},
+        {"music invalid","FF6060","Benutzung: /srp music on|off|status|chance 0-100"},
+        {"ambient chance 101","FF6060","Benutzung: /srp ambient chance 0-100"},
+        {"ambient interval 120 30","FF6060","Benutzung: /srp ambient interval MIN MAX (30-7200s)"},
+        {"ambient invalid","FF6060","/srp ambient [test|on|off|status|chance 0-100|combat on/off|interval MIN MAX]"},
+        {"invalid","FF6060","Unbekannter Faehigkeits-Schluessel: INVALID (/srp list)"},
+        {"ambient test","FFD166","Ambient derzeit blockiert (Klasse, Kampf, Cooldown oder Textchance)."},
+    }
+    for _, case in ipairs(cases) do
+        env.SlashCmdList.SCHURKENRP(case[1])
+        assert(messages[#messages]=="|cffFFF569SchurkenRP:|r |cff"..case[2]..case[3].."|r",case[1])
+    end
+    addon.ready=false
+    env.SlashCmdList.SCHURKENRP("channel SAY")
+    assert(messages[#messages]=="|cffFFF569SchurkenRP:|r |cffFFD166Noch nicht initialisiert.|r")
+    addon.ready=true
+    env.SlashCmdList.SCHURKENRP("channel YELL")
+    assert(messages[#messages]=="|cffFFF569SchurkenRP:|r Kanal: YELL (Emotes bleiben /me)")
+    assert(addon.db.chatChannel=="YELL")
+    env.SlashCmdList.SCHURKENRP("racial 50")
+    assert(messages[#messages]=="|cffFFF569SchurkenRP:|r Volkstexte: 50%")
+    assert(addon.db.racialTextChance==50)
+end
 print(name .. " console contract passed")
