@@ -1,11 +1,12 @@
 ## Interface: 16001
-## Title: Schurken RP
+## Title: SchurkenRP
 ## Notes: Mehrsprachige Schurken-Rollenspieltexte
-## Version: 0.2.0
+## Version: 0.2.1
 ## SavedVariablesPerCharacter: SchurkenRP_CharacterDB
 ## OptionalDeps: RPChatMod
 
 config\Settings.lua
+core\Console.lua
 locales\Init.lua
 locales\deDE\Texts.lua
 locales\deDE\Racial.lua

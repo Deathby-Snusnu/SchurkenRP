@@ -3,8 +3,8 @@ local _, addon = ...
 SLASH_SCHURKENRP1 = "/srp"
 SLASH_SCHURKENRP2 = "/schurkenrp"
 
-local function notify(message)
-    print("|cffffaa55SchurkenRP:|r " .. tostring(message))
+local function notify(message, level)
+    addon.Console.Notify(message, level)
 end
 addon.Notify = notify
 local languages = {de="deDE", en="enUS", fr="frFR", dede="deDE", enus="enUS", frfr="frFR"}
@@ -183,7 +183,7 @@ SlashCmdList["SCHURKENRP"] = function(message)
     if addon.HandleCommandQuery(command, arg, "/srp") then return end
     if command == "help" or command == "?" then help()
     elseif command == "status" then addon.CommandStatus()
-    elseif command == "debug" then addon.CommandDebug("ROGUE", "0.2.0")
+    elseif command == "debug" then addon.CommandDebug("ROGUE")
     elseif command == "list" then listKeys(arg:lower())
     elseif command == "music" then MusicCommand(arg)
     elseif command == "ambient" then ambient(arg)
