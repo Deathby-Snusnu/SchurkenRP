@@ -149,6 +149,7 @@ end
 local function help()
     notify("/srp help | status | debug | list [racial|all]")
     addon.CommandHelp("/srp")
+    notify("/srp personal chance [0-100]")
     notify(L("/srp <SCHLÜSSEL> (z.B. SINISTER_STRIKE), /srp ambient [test|on|off|status]", "/srp <KEY> (e.g. SINISTER_STRIKE), /srp ambient [test|on|off|status]", "/srp <CLÉ> (p. ex. SINISTER_STRIKE), /srp ambient [test|on|off|status]"))
     notify("/srp chance 0-100 | cooldown 0-3600 | racial 0-100")
     notify("/srp ambient chance 0-100 | combat on/off | interval MIN MAX")
@@ -181,6 +182,7 @@ SlashCmdList["SCHURKENRP"] = function(message)
     local command, arg = input:match("^(%S+)%s*(.-)%s*$")
     command, arg = command and command:lower() or "help", arg or ""
     if not addon.ready or type(addon.db) ~= "table" then notify(L("Noch nicht initialisiert.", "Not initialized yet.", "Pas encore initialisé."), "warning"); return end
+    if addon.HandlePersonalChanceCommand and addon.HandlePersonalChanceCommand(command, arg, "/srp") then return end
     if addon.HandleCommandQuery(command, arg, "/srp") then return end
     if command == "help" or command == "?" then help()
     elseif command == "status" then addon.CommandStatus()
